@@ -1,3 +1,5 @@
+<img class="rt-logo-manuale" src="../_static/img/prodotti/logo-io-segnalo.svg" alt="">
+
 # Manuale io-Segnalo
 
 Manuale d'uso di io-Segnalo per redattori e amministratori.

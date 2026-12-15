@@ -357,3 +357,28 @@
   .rt-prodotti-titolo { margin: 1.5rem 0 0; }
   .rst-content img.rt-logo-manuale { display: block; height: 56px !important; width: auto !important; max-width: none !important; margin: 0 0 1.25rem; }
 }
+
+/* Intestazione, barra di ricerca e menu laterale fissi (15/12/2026), solo da desktop (lg); su mobile non cambia nulla.
+   - la fascia rossa resta in alto mentre la pagina scorre; sotto restano la barra di ricerca e il menu laterale;
+   - il menu ha uno scorrimento suo, che non trascina la pagina;
+   - body non più alto quanto lo schermo (altrimenti la fascia rossa smette di essere fissa dopo uno schermo).
+   Fuori da @layer base apposta: deve battere .collapse { max-height: 100vh } e .sticky-top { top: 0 } del tema.
+   Se cambia l'altezza della fascia rossa o della barra di ricerca, aggiornare le due variabili. */
+@media (min-width: 992px) {
+  :root {
+    --rt-header-h: 72px;   /* fascia rossa */
+    --rt-utility-h: 73px;  /* barra di ricerca + barra di avanzamento */
+  }
+  html, body { height: auto !important; }
+  body { min-height: 100vh; }
+  body > header.bg-primary { position: sticky; top: 0; z-index: 30; }
+  #utility-bar { top: var(--rt-header-h) !important; }
+  #collapseSidebar {
+    position: sticky;
+    top: calc(var(--rt-header-h) + var(--rt-utility-h));
+    max-height: calc(100vh - var(--rt-header-h) - var(--rt-utility-h));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding-bottom: 1.5rem;
+  }
+}
