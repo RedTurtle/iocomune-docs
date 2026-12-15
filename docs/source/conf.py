@@ -41,7 +41,7 @@ html_favicon = "_static/img/favicon-redturtle.png"
 # These are options specifically for the Wagtail Theme.
 html_theme_options = dict(
     project_name="Manuali d'uso",
-    logo_url="/",
+    logo_url="",  # vuoto: il logo punta alla home del sito con link relativo (funziona anche su GitHub Pages)
     logo_alt="RedTurtle",
     logo_height=48,
     logo="img/tartaruga-cerchio.svg",

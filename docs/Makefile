@@ -33,7 +33,8 @@ i18n-init:
 
 # Regola per aggiornare le traduzioni per una lingua specifica
 i18n-%:
-	sphinx-intl update -p _build/gettext -l $* && sphinx-intl build
+	# -j 1: con più processi in parallelo sphinx-intl a volte crea due volte la stessa cartella (FileExistsError) e la build su GitHub fallisce
+	sphinx-intl update -j 1 -p _build/gettext -l $* && sphinx-intl build
 
 # Helper per mostrare le lingue disponibili e l'uso del comando
 i18n-help:

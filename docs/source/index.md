@@ -7,7 +7,7 @@ Qui trovi i manuali d'uso dei prodotti RedTurtle.
 <a class="rt-prodotto" href="manuale-io-comune/index.html"><img src="_static/img/prodotti/logo-io-comune.svg" alt="io-Comune"><span class="rt-prodotto-desc">Siti istituzionali dei Comuni</span></a>
 <a class="rt-prodotto" href="manuale-io-prenoto/index.html"><img src="_static/img/prodotti/logo-io-prenoto.svg" alt="io-Prenoto"><span class="rt-prodotto-desc">Prenotazione degli appuntamenti</span></a>
 <a class="rt-prodotto" href="manuale-io-cittadino/index.html"><img src="_static/img/prodotti/logo-io-cittadino.svg" alt="io-Cittadino"><span class="rt-prodotto-desc">Pratiche e servizi online per i cittadini</span></a>
-<a class="rt-prodotto" href="manuale-io-segnalo/index.html"><span class="rt-prodotto-nome">io-Segnalo</span><span class="rt-prodotto-desc">Segnalazioni dei cittadini al Comune</span></a>
+<a class="rt-prodotto" href="manuale-io-segnalo/index.html"><img src="_static/img/prodotti/logo-io-segnalo.svg" alt="io-Segnalo"><span class="rt-prodotto-desc">Segnalazioni dei cittadini al Comune</span></a>
 <a class="rt-prodotto" href="manuale-io-sanita/index.html"><img src="_static/img/prodotti/logo-io-sanita.svg" alt="io-Sanità"><span class="rt-prodotto-desc">Siti delle aziende sanitarie</span></a>
 </div>
 
